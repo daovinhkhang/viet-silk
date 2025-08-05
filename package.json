@@ -1,0 +1,55 @@
+{
+  "name": "viet-silk-vogue",
+  "version": "1.0.0",
+  "description": "Website thương mại điện tử cho khăn lụa Việt Nam cao cấp",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "netlify deploy --prod",
+    "preview": "netlify deploy",
+    "cms": "npx netlify-cms-proxy-server"
+  },
+  "keywords": [
+    "vietnamese silk",
+    "silk scarves",
+    "ecommerce",
+    "netlify cms",
+    "paypal",
+    "emailjs"
+  ],
+  "author": "Viet Silk Vogue Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/viet-silk-vogue.git"
+  },
+  "homepage": "https://vietnsilkvogue.netlify.app",
+  "devDependencies": {
+    "netlify-cli": "^17.0.0",
+    "netlify-cms-proxy-server": "^1.3.24"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "netlify": {
+    "build": {
+      "publish": ".",
+      "command": "echo 'Static site deployed'"
+    },
+    "redirects": [
+      {
+        "from": "/admin/*",
+        "to": "/admin/index.html",
+        "status": 200
+      }
+    ]
+  }
+}

@@ -1,0 +1,516 @@
+/* Viet Silk Vogue - Responsive Styles */
+/* Mobile-first responsive design */
+
+/* ===========================
+   MOBILE NAVIGATION
+   =========================== */
+@media (max-width: 1023px) {
+  .navbar-menu {
+    position: fixed;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 100%);
+    background-color: var(--white);
+    border-top: 1px solid var(--gray-200);
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all var(--transition-base);
+    z-index: var(--z-modal);
+    padding: var(--space-6);
+    overflow-y: auto;
+  }
+  
+  .navbar-menu.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .nav-item {
+    border-bottom: 1px solid var(--gray-100);
+  }
+  
+  .nav-item:last-child {
+    border-bottom: none;
+  }
+  
+  .nav-link {
+    padding: var(--space-4) 0;
+    font-size: var(--text-lg);
+  }
+  
+  .dropdown .dropdown-menu {
+    position: static;
+    min-width: auto;
+    background-color: var(--gray-50);
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    margin-top: var(--space-2);
+    padding: var(--space-2) 0;
+  }
+  
+  .dropdown-link {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-base);
+  }
+  
+  /* Mobile menu overlay */
+  .mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-base);
+    z-index: var(--z-modal-backdrop);
+  }
+  
+  .mobile-menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* ===========================
+   HERO SECTION RESPONSIVE
+   =========================== */
+@media (max-width: 767px) {
+  .hero-title {
+    font-size: var(--text-3xl);
+  }
+  
+  .hero-subtitle {
+    font-size: var(--text-base);
+  }
+  
+  .hero-actions {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+  
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero-title {
+    font-size: var(--text-4xl);
+  }
+  
+  .hero-subtitle {
+    font-size: var(--text-lg);
+  }
+}
+
+/* ===========================
+   GRID LAYOUTS RESPONSIVE
+   =========================== */
+.features-grid {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .features-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.products-grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 480px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===========================
+   SECTION SPACING RESPONSIVE
+   =========================== */
+@media (max-width: 767px) {
+  section {
+    padding: var(--space-12) 0;
+  }
+  
+  .section-title {
+    font-size: var(--text-2xl);
+  }
+  
+  .section-subtitle {
+    font-size: var(--text-base);
+  }
+}
+
+/* ===========================
+   MODAL RESPONSIVE
+   =========================== */
+.modal-content {
+  width: 95%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  margin: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .modal-content {
+    width: 90%;
+    max-width: 600px;
+    margin: var(--space-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  .modal-content {
+    width: auto;
+    min-width: 500px;
+    max-width: 800px;
+  }
+}
+
+/* ===========================
+   FORM RESPONSIVE
+   =========================== */
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .form-row {
+    flex-direction: row;
+  }
+  
+  .form-row .form-group {
+    flex: 1;
+  }
+}
+
+/* ===========================
+   NEWSLETTER RESPONSIVE
+   =========================== */
+.newsletter-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-6);
+}
+
+.newsletter-form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.newsletter-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .newsletter-form .form-group {
+    flex-direction: row;
+  }
+  
+  .newsletter-form .form-input {
+    flex: 1;
+  }
+  
+  .newsletter-form .btn {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) {
+  .newsletter-content {
+    flex-direction: row;
+    text-align: left;
+    justify-content: space-between;
+  }
+  
+  .newsletter-text {
+    flex: 1;
+    margin-right: var(--space-8);
+  }
+  
+  .newsletter-form {
+    flex-shrink: 0;
+    width: auto;
+    min-width: 300px;
+  }
+}
+
+/* ===========================
+   HEADER TOP RESPONSIVE
+   =========================== */
+@media (max-width: 767px) {
+  .header-top {
+    display: none;
+  }
+  
+  .header-info span {
+    font-size: var(--text-xs);
+  }
+  
+  .header-links {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .header-info {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+  
+  .header-links {
+    display: none;
+  }
+}
+
+/* ===========================
+   TYPOGRAPHY RESPONSIVE
+   =========================== */
+@media (max-width: 767px) {
+  h1 {
+    font-size: var(--text-3xl);
+  }
+  
+  h2 {
+    font-size: var(--text-2xl);
+  }
+  
+  h3 {
+    font-size: var(--text-xl);
+  }
+  
+  h4 {
+    font-size: var(--text-lg);
+  }
+}
+
+/* ===========================
+   CONTAINER RESPONSIVE
+   =========================== */
+@media (max-width: 479px) {
+  .container {
+    padding: 0 var(--space-3);
+  }
+}
+
+/* ===========================
+   BUTTON RESPONSIVE
+   =========================== */
+@media (max-width: 767px) {
+  .btn-lg {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-base);
+  }
+  
+  .btn-outline-large {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-base);
+  }
+}
+
+/* ===========================
+   UTILITY RESPONSIVE CLASSES
+   =========================== */
+@media (max-width: 767px) {
+  .hidden-mobile {
+    display: none !important;
+  }
+  
+  .text-center-mobile {
+    text-align: center;
+  }
+  
+  .flex-col-mobile {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .hidden-desktop {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .hidden-tablet {
+    display: none !important;
+  }
+}
+
+/* ===========================
+   CARD RESPONSIVE
+   =========================== */
+.card {
+  background-color: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-header {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.card-body {
+  padding: var(--space-4);
+}
+
+.card-footer {
+  padding: var(--space-4);
+  border-top: 1px solid var(--gray-200);
+  background-color: var(--gray-50);
+}
+
+@media (max-width: 767px) {
+  .card-header,
+  .card-body,
+  .card-footer {
+    padding: var(--space-3);
+  }
+}
+
+/* ===========================
+   ASPECT RATIO UTILITIES
+   =========================== */
+.aspect-ratio {
+  position: relative;
+  width: 100%;
+  height: 0;
+}
+
+.aspect-ratio::after {
+  content: '';
+  display: block;
+  padding-bottom: 100%; /* 1:1 aspect ratio */
+}
+
+.aspect-ratio-4-3::after {
+  padding-bottom: 75%; /* 4:3 aspect ratio */
+}
+
+.aspect-ratio-3-2::after {
+  padding-bottom: 66.666667%; /* 3:2 aspect ratio */
+}
+
+.aspect-ratio-16-9::after {
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+}
+
+.aspect-ratio > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===========================
+   FOCUS STYLES FOR ACCESSIBILITY
+   =========================== */
+@media (prefers-reduced-motion: no-preference) {
+  :focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ===========================
+   PRINT STYLES
+   =========================== */
+@media print {
+  .header,
+  .footer,
+  .btn,
+  .mobile-menu-btn,
+  .search-btn {
+    display: none !important;
+  }
+  
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+    color: black;
+    background: white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    color: black;
+    page-break-after: avoid;
+  }
+  
+  p, li {
+    orphans: 3;
+    widows: 3;
+  }
+  
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+}

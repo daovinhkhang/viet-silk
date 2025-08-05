@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viet Silk Vogue - Content Management</title>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+  <!-- Include the script that builds the page and powers Netlify CMS -->
+  <script src="https://unpkg.com/netlify-cms@^2.0.0/dist/netlify-cms.js"></script>
+  
+  <script>
+    // Initialize Netlify Identity
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+
+    // Custom preview templates
+    var PostPreview = createClass({
+      render: function() {
+        var entry = this.props.entry;
+        var image = entry.getIn(['data', 'image']);
+        var bg = this.props.getAsset(image);
+        return h('div', {},
+          h('h1', {}, entry.getIn(['data', 'title'])),
+          h('img', {src: bg.toString()}),
+          h('div', {"className": "text"}, this.props.widgetFor('body'))
+        );
+      }
+    });
+
+    var ProductPreview = createClass({
+      render: function() {
+        var entry = this.props.entry;
+        var image = entry.getIn(['data', 'image']);
+        var gallery = entry.getIn(['data', 'gallery']);
+        var bg = image ? this.props.getAsset(image) : null;
+        
+        return h('div', {style: {padding: '20px', maxWidth: '600px'}},
+          h('h1', {style: {color: '#2c3e50', marginBottom: '10px'}}, entry.getIn(['data', 'title'])),
+          h('p', {style: {color: '#7f8c8d', fontSize: '18px', marginBottom: '15px'}}, '$' + entry.getIn(['data', 'price'])),
+          bg ? h('img', {src: bg.toString(), style: {width: '100%', height: '300px', objectFit: 'cover', marginBottom: '15px'}}) : null,
+          h('div', {style: {fontSize: '16px', lineHeight: '1.6'}}, this.props.widgetFor('description'))
+        );
+      }
+    });
+
+    // Register preview templates
+    CMS.registerPreviewTemplate("products", ProductPreview);
+    CMS.registerPreviewTemplate("blog", PostPreview);
+  </script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - Viet Silk Vogue</title>
+    <meta name="description" content="Explore our complete collection of premium Vietnamese silk scarves. Classic, modern, and limited edition designs.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/products.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Netlify Identity -->
+    <script type="text/javascript" src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-info">
+                        <span><i class="fas fa-phone"></i> +1 (555) 123-4567</span>
+                        <span><i class="fas fa-envelope"></i> info@vietnsilkvogue.com</span>
+                    </div>
+                    <div class="header-links">
+                        <a href="#" class="header-link">Store Locator</a>
+                        <a href="#" class="header-link">Customer Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="container">
+                <nav class="navbar">
+                    <div class="navbar-brand">
+                        <a href="index.html" class="logo">
+                            <h1>Viet Silk Vogue</h1>
+                            <span class="tagline">Premium Vietnamese Silk</span>
+                        </a>
+                    </div>
+                    
+                    <div class="navbar-menu" id="navbarMenu">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="products.html" class="nav-link active">Collections</a>
+                                <div class="dropdown-menu">
+                                    <a href="products.html?category=classic" class="dropdown-link">Classic Collection</a>
+                                    <a href="products.html?category=modern" class="dropdown-link">Modern Collection</a>
+                                    <a href="products.html?category=limited" class="dropdown-link">Limited Edition</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a href="about.html" class="nav-link">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="contact.html" class="nav-link">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="navbar-actions">
+                        <button class="search-btn" id="searchBtn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <a href="cart.html" class="cart-btn">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                        <button class="mobile-menu-btn" id="mobileMenuBtn">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" placeholder="Search for silk scarves..." class="search-input" id="searchInput">
+                <button class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="search-close" id="searchClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="page-title" id="pageTitle">Our Collections</h1>
+                <p class="page-subtitle" id="pageSubtitle">Discover the finest Vietnamese silk scarves</p>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">Collections</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-layout">
+                <!-- Sidebar Filters -->
+                <aside class="products-sidebar">
+                    <div class="filter-section">
+                        <h3 class="filter-title">Filter By</h3>
+                        
+                        <!-- Category Filter -->
+                        <div class="filter-group">
+                            <h4 class="filter-group-title">Category</h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="" checked>
+                                    <span class="checkmark"></span>
+                                    All Collections
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="classic">
+                                    <span class="checkmark"></span>
+                                    Classic Collection
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="modern">
+                                    <span class="checkmark"></span>
+                                    Modern Collection
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="category" value="limited">
+                                    <span class="checkmark"></span>
+                                    Limited Edition
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Price Filter -->
+                        <div class="filter-group">
+                            <h4 class="filter-group-title">Price Range</h4>
+                            <div class="price-range">
+                                <div class="price-inputs">
+                                    <input type="number" id="priceMin" placeholder="Min" min="0">
+                                    <span class="price-separator">-</span>
+                                    <input type="number" id="priceMax" placeholder="Max" min="0">
+                                </div>
+                                <button class="btn btn-outline btn-sm" id="applyPriceFilter">Apply</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Color Filter -->
+                        <div class="filter-group">
+                            <h4 class="filter-group-title">Colors</h4>
+                            <div class="color-options" id="colorOptions">
+                                <!-- Color options will be populated dynamically -->
+                            </div>
+                        </div>
+                        
+                        <!-- Size Filter -->
+                        <div class="filter-group">
+                            <h4 class="filter-group-title">Size</h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="small">
+                                    <span class="checkmark"></span>
+                                    Small (70x70cm)
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="medium">
+                                    <span class="checkmark"></span>
+                                    Medium (90x90cm)
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="large">
+                                    <span class="checkmark"></span>
+                                    Large (110x110cm)
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Clear Filters -->
+                        <button class="btn btn-outline-large" id="clearFilters">Clear All Filters</button>
+                    </div>
+                </aside>
+                
+                <!-- Products Content -->
+                <main class="products-content">
+                    <!-- Toolbar -->
+                    <div class="products-toolbar">
+                        <div class="products-info">
+                            <span class="products-count" id="productsCount">Loading products...</span>
+                        </div>
+                        
+                        <div class="products-controls">
+                            <div class="sort-dropdown">
+                                <select id="sortSelect" class="sort-select">
+                                    <option value="featured">Featured</option>
+                                    <option value="name-asc">Name A-Z</option>
+                                    <option value="name-desc">Name Z-A</option>
+                                    <option value="price-asc">Price Low to High</option>
+                                    <option value="price-desc">Price High to Low</option>
+                                    <option value="newest">Newest First</option>
+                                </select>
+                            </div>
+                            
+                            <div class="view-toggle">
+                                <button class="view-btn active" data-view="grid" title="Grid View">
+                                    <i class="fas fa-th"></i>
+                                </button>
+                                <button class="view-btn" data-view="list" title="List View">
+                                    <i class="fas fa-list"></i>
+                                </button>
+                            </div>
+                            
+                            <button class="filter-toggle" id="filterToggle">
+                                <i class="fas fa-filter"></i>
+                                Filters
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Active Filters -->
+                    <div class="active-filters" id="activeFilters">
+                        <!-- Active filter tags will be shown here -->
+                    </div>
+                    
+                    <!-- Products Grid -->
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products will be loaded dynamically from Netlify CMS -->
+                        <div class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p>Loading products...</p>
+                        </div>
+                    </div>
+                    
+                    <!-- No Results -->
+                    <div class="no-results" id="noResults" style="display: none;">
+                        <div class="no-results-content">
+                            <i class="fas fa-search"></i>
+                            <h3>No products found</h3>
+                            <p>Try adjusting your filters or search terms</p>
+                            <button class="btn btn-primary" id="resetFilters">Reset Filters</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Load More -->
+                    <div class="load-more" id="loadMore" style="display: none;">
+                        <button class="btn btn-outline-large" id="loadMoreBtn">Load More Products</button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3 class="newsletter-title">Stay Updated</h3>
+                    <p class="newsletter-subtitle">Be the first to know about new collections and exclusive offers</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <h3>Viet Silk Vogue</h3>
+                        <p>Premium Vietnamese silk scarves crafted with passion and precision</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?category=classic">Classic Collection</a></li>
+                        <li><a href="products.html?category=modern">Modern Collection</a></li>
+                        <li><a href="products.html?category=limited">Limited Edition</a></li>
+                        <li><a href="products.html">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2024 Viet Silk Vogue. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Configuration -->
+    <script src="config.js"></script>
+    
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/filters.js"></script>
+</body>
+</html>

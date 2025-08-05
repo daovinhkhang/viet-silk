@@ -1,0 +1,118 @@
+# Viet Silk Vogue - Homepage Configuration
+
+# Hero Section
+hero:
+  title: "Exquisite Vietnamese Silk"
+  subtitle: "Discover our collection of premium handcrafted silk scarves from the artisans of Hanoi"
+  image: "/assets/images/hero/hero-1.jpg"
+  cta_text: "Shop Collection"
+  cta_link: "/products.html"
+  
+  # Additional hero slides
+  slides:
+    - title: "Innovation Meets Tradition"
+      subtitle: "Where centuries-old techniques blend with contemporary design"
+      image: "/assets/images/hero/hero-2.jpg"
+      cta_text: "Modern Collection"
+      cta_link: "/products.html?category=modern"
+      secondary_cta_text: "Classic Collection"
+      secondary_cta_link: "/products.html?category=classic"
+
+# Featured Products Section
+featured_products:
+  title: "Featured Collection"
+  subtitle: "Discover our most popular silk scarves"
+  count: 8
+  show_category_filter: true
+  categories:
+    - "classic"
+    - "modern"
+    - "limited"
+
+# About Preview Section
+about:
+  title: "The Art of Vietnamese Silk"
+  subtitle: "A heritage of excellence spanning generations"
+  content: |
+    For over three centuries, Vietnamese artisans have perfected the art of silk weaving. 
+    Our scarves represent the pinnacle of this tradition, combining time-honored techniques 
+    with contemporary design sensibilities.
+
+    Each piece in our collection tells a story of dedication, skill, and cultural pride. 
+    From the silkworms carefully tended in the rural provinces to the final hand-finishing 
+    in our Hanoi workshops, every step reflects our commitment to excellence.
+  image: "/assets/images/about/silk-making.jpg"
+  button_text: "Learn More"
+  button_link: "/about.html"
+
+# Features Section
+features:
+  - icon: "fas fa-gem"
+    title: "Premium Quality"
+    description: "100% pure Vietnamese silk, carefully selected and crafted by master artisans"
+  - icon: "fas fa-shipping-fast"
+    title: "Free Shipping"
+    description: "Complimentary shipping on all orders within the United States"
+  - icon: "fas fa-undo"
+    title: "Easy Returns"
+    description: "30-day return policy with hassle-free exchanges"
+  - icon: "fas fa-award"
+    title: "Authentic Craftsmanship"
+    description: "Direct from Hanoi's most respected silk workshops"
+
+# Newsletter Section
+newsletter:
+  title: "Stay Updated"
+  subtitle: "Be the first to know about new collections and exclusive offers"
+  placeholder: "Enter your email address"
+  button_text: "Subscribe"
+  privacy_note: "We respect your privacy and never share your email address"
+
+# Statistics (Optional - for credibility)
+statistics:
+  - number: "500+"
+    label: "Happy Customers"
+  - number: "15"
+    label: "Artisan Partners"
+  - number: "25+"
+    label: "Unique Designs"
+  - number: "3"
+    label: "Generations of Craft"
+
+# Testimonials
+testimonials:
+  - quote: "The quality is exceptional. I've never owned such a beautiful silk scarf."
+    author: "Sarah M."
+    location: "New York, NY"
+    rating: 5
+  - quote: "The craftsmanship is evident in every detail. Absolutely worth the investment."
+    author: "Jennifer L."
+    location: "Los Angeles, CA" 
+    rating: 5
+  - quote: "I bought this as a gift for my mother and she was thrilled. The packaging was beautiful too."
+    author: "Michael R."
+    location: "Chicago, IL"
+    rating: 5
+
+# Call-to-Action Banners
+cta_banners:
+  - title: "Limited Edition Collection"
+    subtitle: "Exclusive designs available for a limited time"
+    image: "/assets/images/banners/limited-edition.jpg"
+    button_text: "Shop Limited Edition"
+    button_link: "/products.html?category=limited"
+    style: "dark" # or "light"
+  - title: "Gift Cards Available"
+    subtitle: "Give the gift of Vietnamese silk elegance"
+    image: "/assets/images/banners/gift-cards.jpg"
+    button_text: "Purchase Gift Card"
+    button_link: "/contact.html"
+    style: "light"
+
+# Instagram Feed (Optional)
+instagram:
+  enabled: true
+  username: "vietnsilkvogue"
+  hashtag: "#vietnsilkvogue"
+  title: "Follow Our Journey"
+  subtitle: "See our latest designs and behind-the-scenes content"

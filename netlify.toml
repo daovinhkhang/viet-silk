@@ -1,0 +1,186 @@
+# Netlify configuration for Viet Silk Vogue
+
+[build]
+  # Build command (if using a build process)
+  # command = "npm run build"
+  
+  # Publish directory
+  publish = "."
+  
+  # Functions directory (for serverless functions if needed)
+  functions = "netlify/functions"
+
+[build.environment]
+  # Environment variables for build
+  NODE_VERSION = "18"
+
+# Redirect rules
+[[redirects]]
+  # Handle client-side routing for single page application behavior
+  from = "/admin/*"
+  to = "/admin/index.html"
+  status = 200
+
+[[redirects]]
+  # Redirect product pages with old structure
+  from = "/product/:id"
+  to = "/product-detail.html?id=:id"
+  status = 301
+
+[[redirects]]
+  # Handle collections routing
+  from = "/collection/:category"
+  to = "/products.html?category=:category"
+  status = 301
+
+[[redirects]]
+  # Handle old blog URLs
+  from = "/blog/:slug"
+  to = "/blog.html?slug=:slug"
+  status = 301
+
+# Headers for security and performance
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Security headers
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    
+    # Content Security Policy
+    Content-Security-Policy = """
+      default-src 'self';
+      script-src 'self' 'unsafe-inline' 'unsafe-eval' 
+        https://identity.netlify.com 
+        https://unpkg.com/netlify-cms@^2.0.0 
+        https://www.paypal.com 
+        https://cdn.jsdelivr.net 
+        https://www.google-analytics.com 
+        https://www.googletagmanager.com;
+      style-src 'self' 'unsafe-inline' 
+        https://fonts.googleapis.com 
+        https://cdnjs.cloudflare.com;
+      font-src 'self' 
+        https://fonts.gstatic.com 
+        https://cdnjs.cloudflare.com;
+      img-src 'self' data: blob: 
+        https://images.unsplash.com 
+        https://res.cloudinary.com 
+        https://ucarecdn.com 
+        https://www.paypalobjects.com;
+      connect-src 'self' 
+        https://api.netlify.com 
+        https://identity.netlify.com 
+        https://api.paypal.com 
+        https://api.sandbox.paypal.com 
+        https://api.emailjs.com;
+      frame-src 'self' 
+        https://www.paypal.com 
+        https://www.sandbox.paypal.com;
+      object-src 'none';
+      base-uri 'self';
+      form-action 'self' 
+        https://www.paypal.com 
+        https://www.sandbox.paypal.com;
+    """
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    # Cache static assets for 1 year
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Content-Type = "text/css; charset=utf-8"
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Content-Type = "application/javascript; charset=utf-8"
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*.jpg"
+  [headers.values]
+    Content-Type = "image/jpeg"
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Content-Type = "image/png"
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*.webp"
+  [headers.values]
+    Content-Type = "image/webp"
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    # Disable caching for admin pages
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    
+# Plugin configuration
+[[plugins]]
+  package = "netlify-plugin-submit-sitemap"
+  [plugins.inputs]
+    baseUrl = "https://vietnsilkvogue.netlify.app"
+    sitemapPath = "/sitemap.xml"
+    providers = [
+      "google",
+      "bing"
+    ]
+
+# Form handling for contact forms
+[forms]
+  # Enable form handling
+  [forms.settings]
+    # Spam filtering
+    spam_protection = true
+
+# Git LFS configuration for large files
+[lfs]
+  # Enable Git LFS for large assets
+  enabled = true
+
+# Branch deploy settings
+[context.production.environment]
+  HUGO_VERSION = "0.54.0"
+  HUGO_ENV = "production"
+  NODE_ENV = "production"
+
+[context.deploy-preview.environment]
+  HUGO_VERSION = "0.54.0"
+
+[context.branch-deploy.environment]
+  HUGO_VERSION = "0.54.0"
+
+# Dev server settings (for local development)
+[dev]
+  command = "npx netlify-cms-proxy-server"
+  port = 8081
+  targetPort = 3000
+  publish = "."
+  autoLaunch = false
+
+# Edge functions (if needed for advanced functionality)
+# [[edge_functions]]
+#   function = "product-search"
+#   path = "/api/search/*"
+
+# Environment variables (set in Netlify dashboard for security)
+# These are examples - actual values should be set in Netlify UI
+# PAYPAL_CLIENT_ID = "your-paypal-client-id"
+# PAYPAL_CLIENT_SECRET = "your-paypal-client-secret"
+# EMAILJS_PUBLIC_KEY = "your-emailjs-public-key"
+# EMAILJS_SERVICE_ID = "your-emailjs-service-id"
+# EMAILJS_TEMPLATE_ID = "your-emailjs-template-id"

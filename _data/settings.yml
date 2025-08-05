@@ -1,0 +1,83 @@
+# Viet Silk Vogue - Site Settings
+
+# Basic Site Information
+title: "Viet Silk Vogue"
+description: "Premium Vietnamese silk scarves handcrafted by master artisans in Hanoi. Discover exquisite designs that blend traditional craftsmanship with contemporary elegance."
+email: "info@vietnsilkvogue.com"
+phone: "+1 (555) 123-4567"
+address: |
+  123 Silk Street
+  Fashion District
+  New York, NY 10001
+  United States
+hours: |
+  Monday - Friday: 9:00 AM - 6:00 PM EST
+  Saturday: 10:00 AM - 4:00 PM EST
+  Sunday: Closed
+
+# Social Media Links
+social:
+  facebook: "https://www.facebook.com/vietnsilkvogue"
+  instagram: "https://www.instagram.com/vietnsilkvogue"
+  pinterest: "https://www.pinterest.com/vietnsilkvogue"
+  twitter: "https://www.twitter.com/vietnsilkvogue"
+
+# SEO Settings
+seo:
+  title: "Viet Silk Vogue - Premium Vietnamese Silk Scarves | Handcrafted in Hanoi"
+  description: "Discover exquisite Vietnamese silk scarves handcrafted by master artisans in Hanoi. Premium quality, authentic designs, and timeless elegance. Free shipping within the US."
+  keywords: "vietnamese silk scarves, hanoi silk, premium silk scarves, handcrafted scarves, luxury accessories, vietnamese craftsmanship, silk accessories, fashion scarves"
+  google_analytics: "G-XXXXXXXXXX"
+
+# Business Information
+business:
+  founded: "2020"
+  registration: "Silk Vogue LLC"
+  tax_id: "XX-XXXXXXX"
+  location: "New York, USA"
+  shipping_countries:
+    - "United States"
+    - "Canada" 
+    - "United Kingdom"
+    - "Australia"
+    - "European Union"
+
+# Payment & Shipping
+payment:
+  methods:
+    - "PayPal"
+    - "Credit Cards (via PayPal)"
+  currency: "USD"
+  
+shipping:
+  free_threshold: 200.00
+  standard_cost: 15.00
+  standard_days: "5-7"
+  express_cost: 25.00
+  express_days: "2-3"
+  overnight_cost: 35.00
+  overnight_days: "1"
+
+# Policies
+policies:
+  return_days: 30
+  warranty: "1 Year Quality Guarantee"
+  care: "Professional dry cleaning recommended"
+  authenticity: "Certificate of authenticity included with limited edition items"
+
+# Company Values
+values:
+  - title: "Excellence"
+    description: "We accept nothing less than perfection in every thread, every pattern, and every finished piece."
+  - title: "Authenticity" 
+    description: "Our scarves are genuine expressions of Vietnamese culture, created by artisans who live and breathe this ancient craft."
+  - title: "Sustainability"
+    description: "We're committed to environmentally responsible practices that preserve both our craft and our planet."
+  - title: "Community"
+    description: "We support the artisan communities that make our work possible, ensuring fair compensation and preserving traditional skills."
+
+# Newsletter
+newsletter:
+  provider: "EmailJS"
+  signup_incentive: "Get 10% off your first order when you subscribe to our newsletter"
+  frequency: "Monthly updates with new collections and exclusive offers"

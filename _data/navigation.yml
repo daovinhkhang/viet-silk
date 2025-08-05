@@ -1,0 +1,125 @@
+# Viet Silk Vogue - Navigation Configuration
+
+# Main Navigation Menu
+main:
+  - label: "Home"
+    url: "/"
+    
+  - label: "Collections"
+    url: "/products.html"
+    submenu:
+      - label: "All Products"
+        url: "/products.html"
+      - label: "Classic Collection"
+        url: "/products.html?category=classic"
+      - label: "Modern Collection"
+        url: "/products.html?category=modern"
+      - label: "Limited Edition"
+        url: "/products.html?category=limited"
+        
+  - label: "About"
+    url: "/about.html"
+    
+  - label: "Contact"
+    url: "/contact.html"
+
+# Footer Navigation
+footer:
+  - title: "Collections"
+    links:
+      - label: "Classic Collection"
+        url: "/products.html?category=classic"
+      - label: "Modern Collection"
+        url: "/products.html?category=modern" 
+      - label: "Limited Edition"
+        url: "/products.html?category=limited"
+      - label: "All Products"
+        url: "/products.html"
+        
+  - title: "Customer Care"
+    links:
+      - label: "Contact Us"
+        url: "/contact.html"
+      - label: "Size Guide"
+        url: "/size-guide.html"
+      - label: "Care Instructions"
+        url: "/care-instructions.html"
+      - label: "Returns & Exchanges"
+        url: "/returns.html"
+      - label: "Shipping Info"
+        url: "/shipping.html"
+        
+  - title: "Company"
+    links:
+      - label: "About Us"
+        url: "/about.html"
+      - label: "Our Story"
+        url: "/about.html#story"
+      - label: "Artisan Partners"
+        url: "/about.html#artisans"
+      - label: "Sustainability"
+        url: "/sustainability.html"
+      - label: "Press"
+        url: "/press.html"
+
+# Mobile Navigation (simplified for mobile menu)
+mobile:
+  - label: "Home"
+    url: "/"
+    
+  - label: "All Products"
+    url: "/products.html"
+    
+  - label: "Classic Collection"
+    url: "/products.html?category=classic"
+    
+  - label: "Modern Collection" 
+    url: "/products.html?category=modern"
+    
+  - label: "Limited Edition"
+    url: "/products.html?category=limited"
+    
+  - label: "About"
+    url: "/about.html"
+    
+  - label: "Contact"
+    url: "/contact.html"
+    
+  - label: "Cart"
+    url: "/cart.html"
+    
+# Header Top Links
+header_top:
+  - label: "Store Locator"
+    url: "#"
+  - label: "Customer Service"
+    url: "/contact.html"
+
+# Quick Links (can be used in various places)
+quick_links:
+  - label: "Track Your Order"
+    url: "/track-order.html"
+  - label: "Gift Cards"
+    url: "/gift-cards.html"
+  - label: "Wholesale Inquiries"
+    url: "/contact.html?subject=wholesale"
+  - label: "Press & Media"
+    url: "/press.html"
+
+# Breadcrumb Configuration
+breadcrumbs:
+  home_label: "Home"
+  separator: "/"
+  show_current: true
+  
+# Search Configuration
+search:
+  placeholder: "Search for silk scarves..."
+  suggestions:
+    - "lotus scarf"
+    - "bamboo pattern"
+    - "classic collection"
+    - "modern design"
+    - "limited edition"
+    - "blue silk scarf"
+    - "large scarf"
