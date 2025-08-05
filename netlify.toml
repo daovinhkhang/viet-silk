@@ -1,10 +1,10 @@
 # Netlify configuration for Viet Silk Vogue
 
 [build]
-  # Build command (if using a build process)
-  # command = "npm run build"
+  # No build command needed for static HTML site
+  # command = ""
   
-  # Publish directory
+  # Publish directory (root directory contains all HTML files)
   publish = "."
   
   # Functions directory (for serverless functions if needed)
@@ -151,18 +151,6 @@
 [lfs]
   # Enable Git LFS for large assets
   enabled = true
-
-# Branch deploy settings
-[context.production.environment]
-  HUGO_VERSION = "0.54.0"
-  HUGO_ENV = "production"
-  NODE_ENV = "production"
-
-[context.deploy-preview.environment]
-  HUGO_VERSION = "0.54.0"
-
-[context.branch-deploy.environment]
-  HUGO_VERSION = "0.54.0"
 
 # Dev server settings (for local development)
 [dev]

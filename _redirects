@@ -1,0 +1,19 @@
+# Redirects for Viet Silk Vogue website
+
+# Handle client-side routing for admin
+/admin/*    /admin/index.html   200
+
+# Redirect product pages with old structure
+/product/:id    /product-detail.html?id=:id    301
+
+# Handle collections routing
+/collection/:category    /products.html?category=:category    301
+
+# Handle old blog URLs
+/blog/:slug    /blog.html?slug=:slug    301
+
+# Handle direct file access for HTML files
+/*.html    /index.html    200
+
+# Handle 404 errors
+/*    /index.html    404 
